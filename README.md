@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm LilRedHat 👋
 
-<!--
-**LilRedHat/LilRedHat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Architecting AI-native developer tools, building autonomous agent workflows and contributing to the health of the open-source ecosystem.
 
-Here are some ideas to get you started:
+🚀 Current Projects
+- **[promptlint-cli](https://github.com/LilRedHat/promptlint-cli)**: A fast, offline, static analysis tool for linting AI prompt files. Enforces best practices, prevents broken token structures, and flags conversational token waste.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Core Tech Stack & Focus
+- **Languages & Frameworks:** Python, Node.js, CLI Development
+- **AI & Automation:** Agentic Workflows (Multica), Prompt Engineering Optimization, CI/CD Automation
+- **Interests:** Developer tooling, LLM guardrails, software supply chain security
+
+ 📈 Philosophy
+I believe in treating prompts as code—enforcing strict validation, optimization and structural integrity before hitting production APIs.
