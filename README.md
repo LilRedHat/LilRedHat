@@ -1,4 +1,4 @@
-# Hi, I'm LilRedHat 👋
+# Hi, I'm ArtyScienza 👋
 
 Architecting AI-native developer tools, building autonomous agent workflows and contributing to the health of the open-source ecosystem.
 
